@@ -23,7 +23,7 @@
 
 > 下列图片全部由程序内置截图模式（`--shot`）直接从帧缓冲导出，画面中的 FPS、相机坐标与右上角小地图
 > 都是程序真实绘制的内容。同样的 8 张图也插在 `docs/项目说明文档.docx` 的“七、场景截图”（图 1–图 8）
-> 中，原始 PNG 位于 [`docs/images/`](docs/images)。
+> 中，原始 PNG 位于 [`docs/images/`](docs/images)。报告同时提供 PDF 版 [项目说明文档.pdf](docs/项目说明文档.pdf)（GitHub 可直接预览，共 14 页、8 张截图）。
 
 <table>
 <tr>
@@ -175,6 +175,7 @@ backrooms_lowfear/
 │  ├─ Camera.h / Shader.h  # 课程提供的头文件
 ├─ docs/
 │  ├─ 项目说明文档.docx     # 提交用说明文档（含 8 张场景截图与设计意图）
+│  ├─ 项目说明文档.pdf      # 同一文档的 PDF 导出，便于直接预览
 │  └─ images/              # 场景截图
 ├─ third_party/            # GLFW 3.4、glad、GLM 源码
 └─ tools/                  # 字体/截图等辅助脚本
