@@ -19,7 +19,40 @@
 | HUD | 左上角 FPS 与相机坐标、右上角俯视小地图、窗口标题栏同步刷新、暗角 |
 | 交互 | WASD 移动、鼠标视角、Shift 加速、F1 释放鼠标、Esc 退出；圆形碰撞体不可穿墙 |
 
-![出口与身影](docs/images/shot_07_figure.png)
+### 1.1 场景截图（共 8 张，不同区域与光照条件）
+
+> 下列图片全部由程序内置截图模式（`--shot`）直接从帧缓冲导出，画面中的 FPS、相机坐标与右上角小地图
+> 都是程序真实绘制的内容。同样的 8 张图也插在 `docs/项目说明文档.docx` 的“七、场景截图”（图 1–图 8）
+> 中，原始 PNG 位于 [`docs/images/`](docs/images)。
+
+<table>
+<tr>
+<td width="50%"><img src="docs/images/shot_01_corridor.png" alt="图1 长走廊" width="100%"><br>
+<sub><b>图 1</b>　长走廊：两侧旧墙纸、地面纸张与地毯拼缝，吊顶荧光灯把走廊切成明暗段落</sub></td>
+<td width="50%"><img src="docs/images/shot_02_ramp_down.png" alt="图2 下坡连接段" width="100%"><br>
+<sub><b>图 2</b>　下坡连接段：两级 0.9 m 高差，相机沿坡道下降，天花板随坡倾斜</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/images/shot_03_junction.png" alt="图3 未开灯的转角" width="100%"><br>
+<sub><b>图 3</b>　未开灯的转角：附近灯具都没亮，只有远处漏过来的一点光，场景中最暗的区域之一</sub></td>
+<td width="50%"><img src="docs/images/shot_04_junction.png" alt="图4 明亮的三向分支" width="100%"><br>
+<sub><b>图 4</b>　明亮的三向分支：吊顶灯连续排布，左侧墙面纵向水渍，地面有深色湿斑</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/images/shot_05_dead_end.png" alt="图5 死胡同" width="100%"><br>
+<sub><b>图 5</b>　死胡同：尽头一扇关闭的木门，门上方是绿色安全出口灯，墙边放着一把倒下的椅子</sub></td>
+<td width="50%"><img src="docs/images/shot_06_dark.png" alt="图6 暗走廊与光池" width="100%"><br>
+<sub><b>图 6</b>　暗走廊与光池：只有部分区域被照亮，明暗边界处能看到雾的散射</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/images/shot_07_figure.png" alt="图7 走廊尽头的人影" width="100%"><br>
+<sub><b>图 7</b>　走廊尽头的人影：黑色人形站在安全出口门下，两侧荧光灯勾出轮廓，靠近时平滑淡出</sub></td>
+<td width="50%"><img src="docs/images/shot_08_corridor_2.png" alt="图8 另一侧走廊与转角" width="100%"><br>
+<sub><b>图 8</b>　另一侧走廊与转角：整体照度更低，地面湿斑更明显，右侧近处有一扇侧门</sub></td>
+</tr>
+</table>
+
+截图文件清单：[图 1 长走廊](docs/images/shot_01_corridor.png) · [图 2 下坡连接段](docs/images/shot_02_ramp_down.png) · [图 3 未开灯的转角](docs/images/shot_03_junction.png) · [图 4 明亮的三向分支](docs/images/shot_04_junction.png) · [图 5 死胡同](docs/images/shot_05_dead_end.png) · [图 6 暗走廊与光池](docs/images/shot_06_dark.png) · [图 7 走廊尽头的人影](docs/images/shot_07_figure.png) · [图 8 另一侧走廊与转角](docs/images/shot_08_corridor_2.png)
 
 ---
 
