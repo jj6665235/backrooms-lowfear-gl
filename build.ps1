@@ -7,9 +7,26 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Definition
 $mingw = ''
 $cmd = Get-Command g++ -ErrorAction SilentlyContinue
-if ($cmd) { $mingw = Split-Path $cmd.Source }
-elseif (Test-Path 'F:\游览器下载\mingw64\bin\g++.exe') { $mingw = 'F:\游览器下载\mingw64\bin' }
-else { throw 'MinGW-w64 g++ not found: add its bin directory to PATH.' }
+if ($cmd) {
+    $mingw = Split-Path $cmd.Source
+} else {
+    # common MinGW-w64 install locations, used when PATH has not been updated yet
+    $candidates = @(
+        'C:\mingw64\bin',
+        'C:\msys64\mingw64\bin',
+        'C:\Program Files\mingw64\bin',
+        'C:\TDM-GCC-64\bin',
+        'D:\mingw64\bin',
+        'E:\mingw64\bin',
+        'F:\mingw64\bin'
+    )
+    foreach ($c in $candidates) {
+        if (Test-Path (Join-Path $c 'g++.exe')) { $mingw = $c; break }
+    }
+}
+if (-not $mingw) {
+    throw 'MinGW-w64 g++ not found. Install MinGW-w64 and add its bin directory to PATH, then run again.'
+}
 
 $gxx = Join-Path $mingw 'g++.exe'
 $gcc = Join-Path $mingw 'gcc.exe'
